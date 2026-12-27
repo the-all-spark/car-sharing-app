@@ -8,6 +8,7 @@ A lightweight RESTful API built with Node.js, Express, and MongoDB (Mongoose) to
 
 ### Prerequisites
 Make sure you have [Docker Desktop](https://docs.docker.com/get-docker/) installed on your computer.
+Launch Docker Desktop before running the application.
 
 ### Installation & Running
 
@@ -95,3 +96,18 @@ Book the car by its VIN (create booking).
 
 * `POST /api/bookings/unbook/:vin`  
 Unbook the car by its VIN (finish the trip).
+
+## Screenshots
+
+Endpoints for `/api/drivers`
+![screenshot](./src/assets/api_1_drivers.jpg "Endpoints for /api/drivers")
+
+Endpoints for `/api/cars` and `/api/bookings`
+![screenshot](./src/assets/api_2_cars_bookings.jpg "Endpoints for /api/cars and /api/bookings")
+
+Schemas
+![screenshot](./src/assets/api_3_schemas.jpg "Schemas")
+
+Examples of request and responses' docs
+![screenshot](./src/assets/api_ex_update-driver_request.jpg "Update a driver")
+![screenshot](./src/assets/api_ex_update-driver_responses.jpg "Update a driver. Responses.")
