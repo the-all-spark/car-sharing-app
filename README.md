@@ -51,11 +51,11 @@ Retrieves a list of all cars currently marked as 'In use' with a fuel level less
 Retrieves all cars that are 'Reserved' but the driver's credit/debit card hasn't been authorized.  
 Returns: VIN, location, driver's first/last name, and driver's license number.
 
-* `POST /api/cars/add`  
+* `POST /api/cars`  
 Adds a new car to the car sharing park.
 Request body includes required fields: vin, registrationNumber, productionInfo.
 
-* `PATCH /api/cars/update/:vin`  
+* `PATCH /api/cars/:vin`  
 Update a car by its VIN number.
 
 * `PUT /api/cars/service-old-or-high-mileage`  
@@ -69,7 +69,7 @@ Updates the location of vehicles that meet _both_ condition:
   * and are neither 'In use' nor 'Reserved'.  
 Sets location coordinates to: { longitude: 27.5442615, latitude: 53.8882836 }
 
-* `DELETE /api/cars/delete/:vin`   
+* `DELETE /api/cars/:vin`   
 Removes a specific car from the database using its VIN (Vehicle Identification Number).
 
 ### Drivers
@@ -77,13 +77,13 @@ Removes a specific car from the database using its VIN (Vehicle Identification N
 * `GET /api/drivers`  
 Get all drivers.
 
-* `POST /api/drivers/add`  
+* `POST /api/drivers`  
 Add a new driver.
 
-* `PATCH /api/update/:licenseNumber`  
+* `PATCH /api/drivers/:licenseNumber`  
 Update a driver by licenseNumber.
 
-* `DELETE /api/cars/delete/:licenseNumber`   
+* `DELETE /api/drivers/:licenseNumber`   
 Remove a driver by license number.
 
 ### Bookings
